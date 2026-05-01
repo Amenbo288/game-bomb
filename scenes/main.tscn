@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://dg3dty1djq78c"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_jyeqc"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_dd6o3"]
+[ext_resource type="Script" path="res://scripts/hazard_spawner.gd" id="3_b1vh3"]
+[ext_resource type="PackedScene" path="res://scenes/bomb.tscn" id="4_aaua2"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_jyeqc")
+
+[node name="Player" parent="." instance=ExtResource("2_dd6o3")]
+position = Vector2(320, 320)
+
+[node name="HazardSpawner" type="Node2D" parent="."]
+script = ExtResource("3_b1vh3")
+bomb_scene = ExtResource("4_aaua2")
+
+[node name="Timer" type="Timer" parent="HazardSpawner"]
+
+[node name="GameTick" type="Timer" parent="."]

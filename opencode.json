@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "godot": {
+      "type": "local",
+      "command": ["node", "/home/wltr/proyectos/godot/godot-mcp/build/index.js"],
+      "enabled": true,
+      "environment": {
+        "GODOT_PATH": "/home/wltr/.local/bin/godot"
+      }
+    }
+  }
+}
